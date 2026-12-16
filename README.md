@@ -10,7 +10,7 @@ Software Developer
 **:zap: Recent Activity:**
 [![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dcanomainar10&custom_title=Daniel%27s%20Activity%20Graph&theme=react&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dcanomainar10&theme=dracula)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dcanomainar10&theme=github-compact)
 
  A little more about me...  
 
